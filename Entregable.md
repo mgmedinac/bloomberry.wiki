@@ -20,3 +20,7 @@ El alcance del proyecto contempla el diseño y desarrollo de una plataforma web 
 
 El beneficio principal de la propuesta es brindar a los clientes una experiencia de compra más fácil, confiable y personalizada, donde no solo acceden a productos naturales de calidad, sino también a recomendaciones inteligentes que los guíen en la elección según sus intereses y necesidades específicas. Con ello, se busca diferenciar la tienda de otros comercios electrónicos y promover el consumo consciente y saludable.
 
+
+## 3. Diagrama de clases: 
+<img width="200" alt="Screenshot 2025-09-01 at 11 54 23 AM" src="https://github.com/user-attachments/assets/4ba53411-2a3b-4c11-a452-c2039b396974" />
+
