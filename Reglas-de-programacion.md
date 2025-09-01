@@ -1,4 +1,4 @@
-#Reglas de programación: 
+
 
 ##  Reglas para rutas
 Toda ruta debe estar asociada a una vista (View).
