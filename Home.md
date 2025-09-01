@@ -1,9 +1,11 @@
 # 🌱 Bloom Berry
 Bloom Berry es una tienda virtual de productos naturales desarrollada en Django.
 Su valor agregado es un chatbot con inteligencia artificial que recomienda productos personalizados.
+
 ## 👥 Integrantes
-Maria Clara Medina Gómez
-Salome Serna Restrepo
+* Maria Clara Medina Gómez
+* Salome Serna Restrepo
+
 ## 📑 Documentación
 [📄 Entregable](https://github.com/mgmedinac/bloomberry/wiki/Entregable)
 
