@@ -1,7 +1,7 @@
 
 ## 1. Logotipo del equipo: 
+<img width="1563" height="1563" alt="logo1" src="https://github.com/user-attachments/assets/a853bb52-a9a6-4b02-82fb-182f92aad381" />
 
-<img width="200" alt="Logotipo Bloom Berry" src="https://github.com/user-attachments/assets/3c347e9f-fea0-4765-b828-cc39de4a4fd5" />
 
 ## 2. Modelo verbal definitivo:
 El proyecto consiste en el desarrollo de una tienda virtual de productos naturales, que incluirá desde alimentos saludables hasta productos cosméticos, orientada a usuarios que buscan alternativas sostenibles y beneficiosas para su bienestar. La tienda tendrá como valor agregado un chat interactivo con inteligencia artificial, el cual permitirá recomendar productos personalizados según las necesidades, preferencias o problemas que exprese el usuario.
@@ -22,8 +22,7 @@ El beneficio principal de la propuesta es brindar a los clientes una experiencia
 
 
 ## 3. Diagrama de clases: 
-<img width="200" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/4ba53411-2a3b-4c11-a452-c2039b396974" />
-
+<img width="1110" height="660" alt="Screenshot 2025-09-09 at 9 34 46 PM" src="https://github.com/user-attachments/assets/1d84d65f-f960-41d6-8dbd-65573a6fa2c9" />
 
 ## 4. Diagrama de arquitectura: 
 
