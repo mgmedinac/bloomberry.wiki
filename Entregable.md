@@ -26,5 +26,7 @@ El beneficio principal de la propuesta es brindar a los clientes una experiencia
 
 ## 4. Diagrama de arquitectura: 
 
-![28a87261-739f-4602-b6bc-6564f4285a6d](https://github.com/user-attachments/assets/2c1a9efc-b24f-453a-9cf4-94a6d22b9389)
+<img width="902" height="542" alt="ArchitectureDiagramMVT" src="https://github.com/user-attachments/assets/4d45b143-9f99-4ab3-bc10-db7c89fd551e" />
+
+
 
