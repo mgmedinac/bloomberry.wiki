@@ -1,6 +1,6 @@
 
 ## 1. Logotipo del equipo: 
-<img width="1563" height="1563" alt="logo1" src="https://github.com/user-attachments/assets/a853bb52-a9a6-4b02-82fb-182f92aad381" />
+<img width="200"  alt="logo1" src="https://github.com/user-attachments/assets/a853bb52-a9a6-4b02-82fb-182f92aad381" />
 
 
 ## 2. Modelo verbal definitivo:
