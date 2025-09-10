@@ -22,5 +22,10 @@ El beneficio principal de la propuesta es brindar a los clientes una experiencia
 
 
 ## 3. Diagrama de clases: 
-<img width="200" alt="Screenshot 2025-09-01 at 11 54 23 AM" src="https://github.com/user-attachments/assets/4ba53411-2a3b-4c11-a452-c2039b396974" />
+<img width="200" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/4ba53411-2a3b-4c11-a452-c2039b396974" />
+
+
+## 4. Diagrama de arquitectura: 
+
+![28a87261-739f-4602-b6bc-6564f4285a6d](https://github.com/user-attachments/assets/2c1a9efc-b24f-453a-9cf4-94a6d22b9389)
 
